@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+}
+
+.logo-font {
+  font-family: Georgia, serif;
+}
+
+.gold {
+  color: #D4AF37;
+}
+
+.section {
+  padding: 120px 8%;
+}
